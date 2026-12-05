@@ -75,7 +75,7 @@ int main() {
 
 # OUTPUT
 
-<img width="870" height="537" alt="image" src="https://github.com/user-attachments/assets/452200ae-e525-40d9-91de-e94d0f914721" />
+<img width="1060" height="547" alt="image" src="https://github.com/user-attachments/assets/9c361d3a-a212-4be9-a183-5ef738c79c3c" />
 
 
 # Result
